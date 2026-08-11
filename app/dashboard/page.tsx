@@ -1,9 +1,11 @@
-import { fetchRevenue } from '@/app/_lib/data';
+import { fetchLatestInvoices, fetchRevenue } from '@/app/_lib/data';
+import LatestInvoices from '@/app/_ui/dashboard/latest-invoices';
 import RevenueChart from '@/app/_ui/dashboard/revenue-chart';
 import { lusitana } from '@/app/_ui/fonts';
 
 export default async function Page() {
 	const revenue = await fetchRevenue();
+	const latestInvoices = await fetchLatestInvoices();
 
 	return (
 		<main>
@@ -22,7 +24,7 @@ export default async function Page() {
 			</div>
 			<div className='mt-6 grid grid-cols-1 gap-6 md:grid-cols-4 lg:grid-cols-8'>
 				<RevenueChart revenue={revenue} />
-				{/* <LatestInvoices latestInvoices={latestInvoices} /> */}
+				<LatestInvoices latestInvoices={latestInvoices} />
 			</div>
 		</main>
 	);
