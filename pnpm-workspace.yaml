@@ -1,9 +1,10 @@
 packages:
-  - .
+    - .
 allowBuilds:
-  bcrypt: true
-  sharp: true
+    bcrypt: true
+    sharp: true
+    unrs-resolver: true
 minimumReleaseAge: 2880
 onlyBuiltDependencies:
-  - bcrypt
-  - sharp
+    - bcrypt
+    - sharp
