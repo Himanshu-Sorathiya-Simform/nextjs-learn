@@ -1,7 +1,12 @@
 import { fetchCustomers, fetchInvoiceById } from '@/app/_lib/data';
 import Breadcrumbs from '@/app/_ui/invoices/breadcrumbs';
 import Form from '@/app/_ui/invoices/edit-form';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
+
+export const metadata: Metadata = {
+	title: 'Edit',
+};
 
 export default async function Page(props: { params: Promise<{ id: string }> }) {
 	const params = await props.params;

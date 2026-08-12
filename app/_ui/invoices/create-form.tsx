@@ -1,3 +1,5 @@
+'use client';
+
 import { createInvoice, State } from '@/app/_lib/actions';
 import { CustomerField } from '@/app/_lib/definitions';
 import { UserCircleIcon } from '@heroicons/react/24/outline';
@@ -53,7 +55,6 @@ export default function Form({ customers }: { customers: CustomerField[] }) {
 							))}
 					</div>
 				</div>
-				// ...
 			</div>
 		</form>
 	);

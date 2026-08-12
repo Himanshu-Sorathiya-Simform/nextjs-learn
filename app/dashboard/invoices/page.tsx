@@ -5,7 +5,12 @@ import Pagination from '@/app/_ui/invoices/pagination';
 import Table from '@/app/_ui/invoices/table';
 import Search from '@/app/_ui/search';
 import { InvoicesTableSkeleton } from '@/app/_ui/skeletons';
+import type { Metadata } from 'next';
 import { Suspense } from 'react';
+
+export const metadata: Metadata = {
+	title: 'Invoices',
+};
 
 export default async function Page(props: {
 	searchParams?: Promise<{

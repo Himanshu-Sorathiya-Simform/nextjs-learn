@@ -1,6 +1,11 @@
 import AcmeLogo from '@/app/_ui/acme-logo';
 import LoginForm from '@/app/_ui/login-form';
+import type { Metadata } from 'next';
 import { Suspense } from 'react';
+
+export const metadata: Metadata = {
+	title: 'Login',
+};
 
 export default function LoginPage() {
 	return (

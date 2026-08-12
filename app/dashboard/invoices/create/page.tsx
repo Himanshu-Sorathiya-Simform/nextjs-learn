@@ -1,6 +1,11 @@
 import { fetchCustomers } from '@/app/_lib/data';
 import Breadcrumbs from '@/app/_ui/invoices/breadcrumbs';
 import Form from '@/app/_ui/invoices/create-form';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+	title: 'Create',
+};
 
 export default async function Page() {
 	const customers = await fetchCustomers();
@@ -17,7 +22,7 @@ export default async function Page() {
 					},
 				]}
 			/>
-            
+
 			<Form customers={customers} />
 		</main>
 	);
